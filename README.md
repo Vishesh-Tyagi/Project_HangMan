@@ -1,8 +1,8 @@
 # Hangman – Word Guessing Game
 
 ## Team Details
-- **Team Name:** (your team name)
-- **Section:** (your section)
+- **Team Name:** CodeBreakers
+- **Section:** G
 - **Language:** C
 
 ## Team Members
