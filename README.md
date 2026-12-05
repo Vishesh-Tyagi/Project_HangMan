@@ -9,6 +9,7 @@
 1. Vishesh Tyagi – 26CSU306
 2. Ishan Bhargava – 26CSU319
 3. Abhyuday Agarwal – 26CSU315
+4. Yashwardhan Raj - 26CSU314
 
 ## Project Description
 Hangman is a console-based word guessing game made using C. The computer picks a secret word from a list, and the player has to guess it one letter at a time. Only 6 wrong guesses are allowed.
